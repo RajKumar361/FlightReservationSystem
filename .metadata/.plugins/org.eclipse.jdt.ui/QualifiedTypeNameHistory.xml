@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="Exceptions.FlightSeatsException"/>
+    <fullyQualifiedTypeName name="Model.Passangers"/>
+    <fullyQualifiedTypeName name="com.sun.media.sound.ModelAbstractChannelMixer"/>
+    <fullyQualifiedTypeName name="java.lang.Exception"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="Model.Flights"/>
+    <fullyQualifiedTypeName name="Exceptions.SeatsUnavailableException"/>
+    <fullyQualifiedTypeName name="java.security.Provider.Service"/>
+    <fullyQualifiedTypeName name="Services.FlightService"/>
+    <fullyQualifiedTypeName name="Services.BookingService"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="Exceptions.FlightsNotFoundException"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+</qualifiedTypeNameHistroy>

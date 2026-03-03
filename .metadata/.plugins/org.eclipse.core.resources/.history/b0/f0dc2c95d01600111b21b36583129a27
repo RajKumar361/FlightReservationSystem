@@ -1,0 +1,9 @@
+package Exceptions;
+
+public class FlightSeatsException extends Exception {
+	public FlightSeatsException(String message)
+	{
+		super(message);
+	}
+
+}
